@@ -1,0 +1,28 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code
+.claude/cache/
+.claude/debug/
+.claude/sessions/
+.claude/backups/
+
+# Logs
+*.log
+.history/
+
+# Local Configuration
+writing-scorer.local.md
+.claude/
+
+# Temporary Files
+*.tmp
+temp/
